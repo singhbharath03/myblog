@@ -4,5 +4,5 @@ title:  "Core beliefs"
 date:   2025-04-16 18:38:02 +0530
 categories: jekyll update
 ---
-- slow is fake
+- [slow](https://jsomers.net/blog/speed-matters) is [fake](https://nat.org/)
 - have a definite view of the future - plan and execute multi year projects
